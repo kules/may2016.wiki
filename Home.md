@@ -2,16 +2,15 @@
 ## Varargs
 Methods that take a variable number of arguments.
 ```java
-public void method(String... names) {
-    int length = names.length;
-    for (String n : names) {}
+public void printTotal(int... numbers) {
+    int total = Arrays.stream(numbers).sum();
 }
 
 // method call
 public static void main(String args[])  { 
-    method("name1");         // one parameter 
-    method("name1", "name2", "name3");  // three parameters 
-    method();            // no parameter 
+    printTotal(1);         // one parameter 
+    printTotal(3, 5, 6);  // three parameters 
+    printTotal();            // no parameter 
 } 
 ```
 ### Prior use
