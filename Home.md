@@ -10,7 +10,7 @@ public void method(String... names) {
 // Driver code
 public static void main(String args[])  { 
     method("name1");         // one parameter 
-    method("name1", "name2", "name3");  // four parameters 
+    method("name1", "name2", "name3");  // three parameters 
     method();            // no parameter 
 } 
 ```
