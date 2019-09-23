@@ -11,8 +11,8 @@ public void printTotal(int... numbers) {
 // method call
 public static void main(String args[])  { 
     printTotal(1);         // one parameter 
-    printTotal(3, 5, 6);  // three parameters 
-    printTotal();            // no parameter 
+    printTotal(3, 5, 6);   // three parameters 
+    printTotal();          // no parameter 
 } 
 ```
 ### Prior use
