@@ -18,8 +18,8 @@ public static void main(String args[])  {
 Arguments are passed as array. 
 
 ### Implementation
-Compiler stores vargarg arguments into an array.
+Compiler stores vararg arguments into an array.
 
 ### Notes
-* Only one vargars parameter.
+* Only one vararg parameter.
 * Should be the last parameter.
