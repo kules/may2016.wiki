@@ -4,7 +4,7 @@ Methods that take a variable number of arguments.
 public void printTotal(int... numbers) {
     int total = Arrays.stream(numbers).sum();
     int total2 = IntStream.of(numbers).sum();
-    System.out.println(String.format("Total: %s, %s", total, total2);
+    System.out.format("Total: %s, %s", total, total2);
 }
 
 // method call
