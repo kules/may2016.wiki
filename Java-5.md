@@ -23,3 +23,4 @@ Compiler stores vararg arguments into an array resulting in a _leaky abstraction
 ### Notes
 * Only one vararg parameter.
 * Should be the last parameter.
+* Generic methods that include vararg input parameters can cause heap pollution.
