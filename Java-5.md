@@ -1,4 +1,3 @@
-# Java 5
 ## Varargs
 Methods that take a variable number of arguments.
 ```java
