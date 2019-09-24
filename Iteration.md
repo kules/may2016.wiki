@@ -16,4 +16,11 @@ for (String name : names) {
 names.forEach(System.out::println);`
 // Map#forEach
 namesMap.forEach((key, value) -> System.out.println(key + " " + value));
+
+// Using Stream
+Map<Integer, String> customers = new HashMap<>();
+customers.entrySet().stream().forEach(e ->
+    System.out.println("Key : " + e.getKey() + " value : " + e.getValue())
+);
+
 ```
