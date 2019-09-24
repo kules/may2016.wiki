@@ -17,9 +17,9 @@ public static void main(String args[])  {
 Arguments are passed as array. 
 
 ### Implementation
-Compiler stores vararg arguments into an array resulting in a _leaky abstraction_.
+Compiler stores varargs arguments into an array resulting in a _leaky abstraction_.
 
 ### Notes
-* Only one vararg parameter.
+* Only one varargs parameter.
 * Should be the last parameter.
-* Generic methods that include vararg input parameters can cause heap pollution.
+* Generic methods that include varargs input parameters can cause heap pollution. Use `@SafeVarargs` to suppress warning compiler generates for this kind of varargs methods.
