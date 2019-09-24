@@ -14,4 +14,5 @@ for (String name : names) {
 
 // Java 8 forEach with lambda expression / method reference
 names.forEach(System.out::println);`
+namesMap.forEach((key, value) -> System.out.println(key + " " + value));
 ```
