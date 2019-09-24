@@ -19,7 +19,7 @@ public static void main(String args[])  {
 Arguments are passed as array. 
 
 ### Implementation
-Compiler stores vararg arguments into an array.
+Compiler stores vararg arguments into an array resulting in a _leaky abstraction_.
 
 ### Notes
 * Only one vararg parameter.
