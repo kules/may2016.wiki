@@ -1,4 +1,4 @@
-```
+```java
 Iterable<String> names = Arrays.asList("github", "bitbucket");
 
 // Old-fashioned
