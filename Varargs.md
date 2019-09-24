@@ -1,4 +1,3 @@
-## Varargs
 Methods that take a variable number of arguments.
 ```java
 public void printTotal(int... numbers) {
