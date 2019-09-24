@@ -6,6 +6,6 @@ for (String name : names) {
     System.out.println(name);
 }
 
-// Java 8 forEach
+// Java 8 forEach with lambda expression
 names.forEach(System.out::println);`
 ```
