@@ -49,4 +49,4 @@ arr.removeAll(Arrays.asList("as"));
 | | ArrayList | LinkedList |
 |---|---|---|
 | Insertion | `add` | `add`<br>`addFirst`<br>`addLast`|
-| Deletion| `remove(int)`<br>`remove(Object)` | `remove(int)`<br>`remove(Object)`<br>`removeFirst`<br>`removeLast`|
+| Deletion| `remove(int)`<br>`remove(Object)`<br>`removeAll(Collection)`<br>`removeIf` | `remove(int)`<br>`remove(Object)`<br>`removeFirst`<br>`removeLast`<br>`removeAll(Collection)`<br>`removeIf` |
