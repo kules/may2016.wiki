@@ -5,6 +5,7 @@ Ordered collection. Can contain duplicate and null elements.
 * **LinkedList**: Double-linked list. Use when insert/delete operations are used more.
 * **Vector**: Synchronized
 * **Stack**: 
+* **CopyOnWriteArrayList** (Concurrent Collection): A thread-safe variant of ArrayList in which all mutative operations (add, set, and so on) are implemented by making a fresh copy of the underlying array.
 
 |                      | ArrayList     | LinkedList |
 | -------------------- |-------------| ----------|
