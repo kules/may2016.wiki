@@ -16,4 +16,5 @@
       * **`LinkedBlockingDeque`**
     * **ArrayDeque**
     * **ConcurrentLinkedDeque**
+    * **LinkedList**
     
