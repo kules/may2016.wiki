@@ -26,4 +26,5 @@ Ordered collection. Can contain duplicate and null elements.
 | | ArrayList | LinkedList |
 |---|---|---|
 | Insertion | `add` | `add`<br>`addFirst`<br>`addLast`|
-| Deletion| `remove(int)`<br>`remove(Object)`<br>`removeAll(Collection)`<br>`removeIf` | `remove(int)`<br>`remove(Object)`<br>`removeFirst`<br>`removeLast`<br>`removeAll(Collection)`<br>`removeIf` |
+| Deletion| `remove(index)`<br>`remove(element)`<br>`removeAll(Collection)`<br>`removeIf` | `remove(index)`<br>`remove(element)`<br>`removeFirst`<br>`removeLast`<br>`removeAll(Collection)`<br>`removeIf` |
+| Update | `set(index, element)` | `set(index, element)` |
