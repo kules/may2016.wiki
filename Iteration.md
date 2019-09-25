@@ -50,3 +50,12 @@ map.entrySet().stream().forEach(e ->
 | Can traverse in forward direction only | Can traverse both forward and backward directions |
 | | Can add/remove/update(`#set`) elements to the collection |
 | | Can get index of element |
+
+### Reverse Iteration
+```
+ListIterator itr = list.listIterator(list.size());
+while (itr.hasPrevious()) {
+    itr.previousIndex();
+    itr.previous();
+}
+```
