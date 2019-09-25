@@ -14,7 +14,7 @@ Ordered collection. Can contain duplicate and null elements.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a7/Random_vs_sequential_access.svg)
 
-
+### Time Complexity
 |  | ArrayList | LinkedList |
 |---|---|----|
 | Search | O(1) for `get(index int)` | O(n) |
