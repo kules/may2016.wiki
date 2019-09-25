@@ -11,3 +11,5 @@ Ordered collection. Can contain duplicate and null elements.
 | Access Indexing      | Random Access Indexing | Sequential Access Indexing |
 | Internal data structure | Array | Doubly linked list |
 | Search algorithm | binary search | linear search |
+
+![](https://upload.wikimedia.org/wikipedia/commons/a/a7/Random_vs_sequential_access.svg)
