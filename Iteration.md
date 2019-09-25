@@ -40,3 +40,4 @@ map.entrySet().stream().forEach(e ->
 | Iterator | ListIterator|
 |---------|---------|
 | Can traverse in forward direction only | Can traverse both forward and backward directions |
+| | Can add elements to the collection |
