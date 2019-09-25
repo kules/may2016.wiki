@@ -17,11 +17,11 @@ names.forEach(System.out::println);
 ```
 
 ### Map
-Old school
 ```
 Map<String, Integer> map = new HashMap<>();
 map.put("first", 1);
 
+// Old school
 for(Map.Entry<String, Integer> entry: map.entrySet()) {
     System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
 }
