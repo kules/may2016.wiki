@@ -31,6 +31,7 @@ list.addFirst("addfirst");
 list.remove(0);
 list.remove("addlast");
 list.removeFirst();
+list.removeLast();
 
 ArrayList<String> arr = new ArrayList<>();
 arr.add("as");
