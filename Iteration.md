@@ -13,16 +13,7 @@ for (String name : names) {
 }
 
 // Java 8 forEach with lambda expression / method reference
-names.forEach(System.out::println);`
-// Map#forEach
-namesMap.forEach((key, value) -> System.out.println(key + " " + value));
-
-// Using Stream
-Map<Integer, String> customers = new HashMap<>();
-customers.entrySet().stream().forEach(e ->
-    System.out.printf("Key : %s | value : %d",e.getKey(), e.getValue())
-);
-
+names.forEach(System.out::println);
 ```
 
 ### Map
@@ -34,4 +25,12 @@ map.put("first", 1);
 for(Map.Entry<String, Integer> entry: map.entrySet()) {
     System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
 }
+
+// Java 8 Stream
+map.forEach((key, value) -> System.out.println(key + " " + value));
+
+// Java 8 Stream
+map.entrySet().stream().forEach(e ->
+    System.out.printf("Key : %s | value : %d",e.getKey(), e.getValue())
+);
 ```
