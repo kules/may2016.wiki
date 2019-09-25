@@ -34,3 +34,9 @@ map.entrySet().stream().forEach(e ->
     System.out.printf("Key : %s | value : %d",e.getKey(), e.getValue())
 );
 ```
+
+### Iterator vs ListIterator
+
+| Iterator | ListIterator|
+|---------|---------|
+| Can traverse in forward direction only | Can traverse both forward and backward directions |
