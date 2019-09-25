@@ -59,3 +59,6 @@ while (itr.hasPrevious()) {
     itr.previous();
 }
 ```
+
+### Fast Fail Iteration
+If another thread modifies the list while iterating, java runtime throws ConcurrentModificationException.
