@@ -36,4 +36,7 @@ list.removeLast();
 ArrayList<String> arr = new ArrayList<>();
 arr.add("as");
 arr.remove("as");
+arr.remove(1);
+arr.removeAll(Arrays.asList("as"));
+
 ```
