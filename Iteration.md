@@ -22,6 +22,14 @@ Map<String, Integer> map = new HashMap<>();
 map.put("first", 1);
 
 // Old school
+Iterator<Map.Entry<String, Integer>> itr = map.entrySet().iterator();
+while(itr.hasNext()) {
+    Map.Entry<String, Integer> entry = itr.next();
+    String key = entry.getKey();
+    Integer value = entry.getValue();
+}
+
+// Java 5 enhanced for loop
 for(Map.Entry<String, Integer> entry: map.entrySet()) {
     System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
 }
