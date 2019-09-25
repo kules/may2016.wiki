@@ -3,7 +3,7 @@ Ordered collection. Can contain duplicate and null elements.
 ### Implementations:
 * **ArrayList**: Array of objects. Use when retrieval/search operations are used more.
 * **LinkedList**: Double-linked list. Use when insert/delete operations are used more.
-* **Vector**: 
+* **Vector**: Synchronized
 * **Stack**: 
 
 |                      | ArrayList     | LinkedList |
@@ -13,3 +13,10 @@ Ordered collection. Can contain duplicate and null elements.
 | Search algorithm | binary search | linear search |
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a7/Random_vs_sequential_access.svg)
+
+
+|  | ArrayList | LinkedList |
+|---|---|----|
+| Search | O(1) for `get(index int)` | O(n) |
+| Deletion | O(n) | O(1) |
+| Insertion | O(n) | O(1) |
