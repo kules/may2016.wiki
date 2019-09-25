@@ -1,0 +1,19 @@
+### Hierarchy
+
+* _Queue_
+  * _BlockingQueue_
+    * _BlockingDeque_
+      * **`LinkedBlockingDeque`**
+    * _TransferQueue_
+      * **LinkedTransferQueue**
+    * **ArrayBlockingQueue**
+    * **LinkedBlockingQueue**
+    * **DelayQueue**
+    * **PriorityBlockingQueue**
+    * **SynchronousQueue**
+  * _Deque_
+    * _BlockingDeque_
+      * **`LinkedBlockingDeque`**
+    * **ArrayDeque**
+    * **ConcurrentLinkedDeque**
+    
