@@ -20,3 +20,19 @@ Ordered collection. Can contain duplicate and null elements.
 | Search | O(1) for `get(index int)` | O(n) |
 | Deletion | O(n) | O(1) |
 | Insertion | O(n) | O(1) |
+
+### Example
+```
+LinkedList<String> list = new LinkedList<>();
+
+list.add("first");
+list.addLast("addlast");
+list.addFirst("addfirst");
+list.remove(0);
+list.remove("addlast");
+list.removeFirst();
+
+ArrayList<String> arr = new ArrayList<>();
+arr.add("as");
+arr.remove("as");
+```
