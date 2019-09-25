@@ -5,4 +5,6 @@
 * Map (does not extend any interfaces)
 
 ![](https://en.proft.me/media/java/collectionsTable.png)
+![](https://1.bp.blogspot.com/-X48Mc_AGBrI/XTL32IKPAdI/AAAAAAAAZvE/DjkTOhnCPagEZtJYpiUxxKEf-N6XrR9HwCLcBGAs/s1600/Which%2BJava%2BCollection%2Bto%2Buse.png)
+
 
