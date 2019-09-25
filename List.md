@@ -1,7 +1,13 @@
 Ordered collection. Can contain duplicate and null elements. 
 
 ### Implementations:
-* **ArrayList**: Array of objects. 
-* **LinkedList**: 
-* **Vector**:
+* **ArrayList**: Array of objects. Use when retrieval/search operations are used more.
+* **LinkedList**: Double-linked list. Use when insert/delete operations are used more.
+* **Vector**: 
 * **Stack**: 
+
+|                      | ArrayList     | LinkedList |
+| -------------------- |:-------------:| ----------:|
+| Access Indexing      | Random Access Indexing | Sequential Access Indexing |
+| Internal data structure | Array | Doubly linked list |
+| Search algorithm | binary search | linear search |
