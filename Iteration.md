@@ -26,7 +26,7 @@ for(Map.Entry<String, Integer> entry: map.entrySet()) {
     System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
 }
 
-// Java 8 Stream
+// Java 8 forEach
 map.forEach((key, value) -> System.out.println(key + " " + value));
 
 // Java 8 Stream
