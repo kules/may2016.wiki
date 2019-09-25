@@ -20,7 +20,18 @@ namesMap.forEach((key, value) -> System.out.println(key + " " + value));
 // Using Stream
 Map<Integer, String> customers = new HashMap<>();
 customers.entrySet().stream().forEach(e ->
-    System.out.println("Key : " + e.getKey() + " value : " + e.getValue())
+    System.out.printf("Key : %s | value : %d",e.getKey(), e.getValue())
 );
 
+```
+
+### Map
+Old school
+```
+Map<String, Integer> map = new HashMap<>();
+map.put("first", 1);
+
+for(Map.Entry<String, Integer> entry: map.entrySet()) {
+    System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
+}
 ```
