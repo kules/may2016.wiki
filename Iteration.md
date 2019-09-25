@@ -12,7 +12,7 @@ for (String name : names) {
     System.out.println(name);
 }
 
-// Java 8 forEach with lambda expression / method reference
+// Java 8 Iterable#forEach with lambda expression / method reference
 names.forEach(System.out::println);
 ```
 
@@ -26,7 +26,7 @@ for(Map.Entry<String, Integer> entry: map.entrySet()) {
     System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
 }
 
-// Java 8 forEach
+// Java 8 Iterable#forEach with lambda expression
 map.forEach((key, value) -> System.out.println(key + " " + value));
 
 // Java 8 Stream
