@@ -31,3 +31,9 @@ Ordered collection. Can contain duplicate and null elements.
 | Update | `set(index, element)` | `set(index, element)` |
 | Search | `get(index)` | `get(index)` |
 | Sort | `Collections.sort(list)` | `Collections.sort(list)` |
+
+### CopyOnWriteArrayList vs Synchronized List
+
+CopyOnWriteArrayList implements all mutative operations (add, set, and so on) by making a fresh copy of the underlying array. So there is no additional overhead during a read operation but massive overhead during a write operation
+
+On the other hand, in case of Collections.synchronizedList(), every operation is synchronized even read operations.
