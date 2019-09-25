@@ -24,18 +24,18 @@ map.put("first", 1);
 // Old school
 Iterator<Map.Entry<String, Integer>> itr = map.entrySet().iterator();
 while(itr.hasNext()) {
-    Map.Entry<String, Integer> entry = itr.next();
-    String key = entry.getKey();
-    Integer value = entry.getValue();
+    Map.Entry<String, Integer> e = itr.next();
+    String key = e.getKey();
+    Integer value = e.getValue();
 }
 
 // Java 5 enhanced for loop
-for(Map.Entry<String, Integer> entry: map.entrySet()) {
-    System.out.printf("Key: %s | Value: %d", entry.getKey(), entry.getValue());
+for(Map.Entry<String, Integer> e: map.entrySet()) {
+    System.out.printf("%s %d", e.getKey(), e.getValue());
 }
 
 // Java 8 Iterable#forEach with lambda expression
-map.forEach((key, value) -> System.out.println(key + " " + value));
+map.forEach((k, v) -> System.out.printf("%s %d", k, v));
 
 // Java 8 Stream
 map.entrySet().stream().forEach(e ->
