@@ -7,7 +7,7 @@ Ordered collection. Can contain duplicate and null elements.
 * **Stack**: 
 
 |                      | ArrayList     | LinkedList |
-| -------------------- |:-------------:| ----------:|
+| -------------------- |-------------| ----------|
 | Access Indexing      | Random Access Indexing | Sequential Access Indexing |
 | Internal data structure | Array | Doubly linked list |
 | Search algorithm | binary search | linear search |
