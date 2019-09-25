@@ -17,4 +17,6 @@
     * **ArrayDeque**
     * **ConcurrentLinkedDeque**
     * **LinkedList**
+  * **AbstractQueue**
+    * **PriorityQueue**
     
