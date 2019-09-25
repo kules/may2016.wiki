@@ -1,8 +1,8 @@
 # Interfaces (Iterable > Collections)
-* List
-* Set
-* Queue
-* Map (does not extend any interfaces)
+* **List**: A collection that does not contain duplicates.
+* **Set**: An ordered collection that can contain duplicate and null elements.
+* **Queue**: Usually a FIFO collection.
+* **Map** (does not extend any interface): A key-value collection. Cannot contain duplicate key.
 
 ![](https://en.proft.me/media/java/collectionsTable.png)
 
