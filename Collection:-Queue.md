@@ -26,3 +26,6 @@
 | insert | add | offer |
 | remove | remove | poll |
 | examine | element | peek | 
+
+### PriorityQueue
+By defauly, backed by min heap data structure.
