@@ -28,4 +28,4 @@
 | examine | element | peek | 
 
 ### PriorityQueue
-By defauly, backed by min heap data structure.
+Bt default, it is backed by min heap data structure.
