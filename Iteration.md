@@ -18,7 +18,7 @@ names.forEach(System.out::println);
 ```
 
 ### Map
-```
+```java
 Map<String, Integer> map = new HashMap<>();
 map.put("first", 1);
 
