@@ -63,3 +63,5 @@ while (itr.hasPrevious()) {
 
 ### Fast Fail Iteration
 If another thread modifies the list while iterating, java runtime throws `ConcurrentModificationException`.
+
+### Split Iterator?
