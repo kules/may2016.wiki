@@ -20,3 +20,9 @@
   * **AbstractQueue**
     * **PriorityQueue**
     
+### Queue
+| Operation | Throws Exception | Return Values |
+|---|---|---|
+| insert | add | offer |
+| remove | remove | poll |
+| examine | element | peek | 
