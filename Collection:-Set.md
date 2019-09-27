@@ -11,3 +11,11 @@
     * _NavigableSet_
       * **ConcurrentSkipListSet** (concurrent)
       * **TreeSet**
+
+## SortedSet
+* `first`
+* `last`
+* `comparator`
+* `subSet`
+* `headSet`
+* `tailSet`
