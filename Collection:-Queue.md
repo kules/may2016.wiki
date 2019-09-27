@@ -34,4 +34,4 @@ Backed by min heap data structure by default.
 | Operation | Non-blocking| Blocking|
 |---|---|---|
 | remove | poll| take |
-| PriorityBlockingQueue is unbounded so `#add` and `#offer` is non-blocking. | 
+| PriorityBlockingQueue is unbounded so `#add` and `#offer` is non-blocking. |
