@@ -15,7 +15,7 @@
 | | Data Structure | Sorting | Iterator | Nulls |
 |--|--|--|--|--|
 | HashSet | HashMap| no | Fail-fast | Yes |
-| LinkedHashSet | HashMap plus linked list | Insertion order | fail-fast | Yes |
+| LinkedHashSet | LinkedHashMap | Insertion order | fail-fast | Yes |
 | EnumSet | Bit Vector | Natural Order | Weakly consistent | no |
 | TreeSet | Red-black Tree | Sorted | Fail-fast | depends |
 | CopyOnWriteArraySet | Array | No | Snapshot | Yes |
