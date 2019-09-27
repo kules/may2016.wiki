@@ -19,6 +19,7 @@
     * **LinkedList**
   * **AbstractQueue**
     * **PriorityQueue**
+    * **ConcurrentLinkedQueue**
     
 ### Queue
 | Operation | Throws Exception | Return Values |
