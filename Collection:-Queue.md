@@ -29,6 +29,7 @@
 
 ###
 | Operation | Throws Exception | Return Values | Blocks | Times out |
+|---|---|---|---|--|
 | insert | add | offer | put | offer |
 | remove | remove | poll | take | poll |
 | examime | element | peek | n/a | n/a |
