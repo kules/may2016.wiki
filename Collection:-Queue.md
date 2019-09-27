@@ -27,6 +27,12 @@
 | remove | remove | poll |
 | examine | element | peek | 
 
+###
+| Operation | Throws Exception | Return Values | Blocks | Times out |
+| insert | add | offer | put | offer |
+| remove | remove | poll | take | poll |
+| examime | element | peek | n/a | n/a |
+
 ### PriorityQueue
 Backed by min heap data structure by default.
 
