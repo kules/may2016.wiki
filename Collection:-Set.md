@@ -11,7 +11,3 @@
       * _NavigableSet_
         * **ConcurrentSkipListSet** (concurrent)
         * **TreeSet**
-| | |
-|--|--|
-| `add` |
-| `remove` | 
