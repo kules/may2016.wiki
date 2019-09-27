@@ -27,7 +27,7 @@
 | remove | remove | poll |
 | examine | element | peek | 
 
-###
+### BlockingQueue
 | Operation | Throws Exception | Return Values | Blocks | Times out |
 |---|---|---|---|--|
 | insert | add | offer | put | offer |
