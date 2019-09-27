@@ -29,3 +29,8 @@
 
 ### PriorityQueue
 Backed by min heap data structure by default.
+
+### PriorityBlockingQueue
+| Operation | Non-blocking| Blocking|
+|---|---|---|
+| remove | poll| take |
