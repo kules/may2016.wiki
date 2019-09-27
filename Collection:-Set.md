@@ -7,7 +7,7 @@
     * **HashSet**
     * **TreeSet**
     * **LinkedHashSet**
-    * _SortedSet_
-      * _NavigableSet_
-        * **ConcurrentSkipListSet** (concurrent)
-        * **TreeSet**
+  * _SortedSet_
+    * _NavigableSet_
+      * **ConcurrentSkipListSet** (concurrent)
+      * **TreeSet**
