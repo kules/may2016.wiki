@@ -37,3 +37,17 @@ Ordered collection. Can contain duplicate and null elements.
 CopyOnWriteArrayList implements all mutative operations (add, set, and so on) by making a fresh copy of the underlying array. So there is no additional overhead during a read operation but massive overhead during a write operation
 
 On the other hand, in case of Collections.synchronizedList(), every operation is synchronized even read operations.
+
+### Functional
+Sum of integers
+Imperative
+```java
+int sum = 0;
+for (int i : arr) {
+    sum += i;
+}
+```
+Functional
+```
+int sum = InstStream.of(arr).sum();
+```
