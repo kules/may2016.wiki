@@ -48,6 +48,6 @@ for (int i : arr) {
 }
 ```
 Functional
-```
+```java
 int sum = InstStream.of(arr).sum();
 ```
