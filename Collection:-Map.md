@@ -17,6 +17,7 @@
 
 # Map
 |  | | Performance |
+|--|--|--|
 | Insert | `put`<br>`putAll`<br>`putIfAbsent`<br> | |
 | Update | `replace`<br>`replaceAll`<br>`compute`<br>`computeIfAbsent`<br>`computeIfPresent` | |
 | Remove | `remove`<br>`clear` | |
