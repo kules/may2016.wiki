@@ -3,7 +3,7 @@
   * **AbstractMap**
     * **EnumMap**
     * **HashMap**
-      * ** LinkedHashMap**
+      * **LinkedHashMap**
     * **WeakHashMap**
   * _SortedMap_
     * _NavigableMap_
