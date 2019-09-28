@@ -5,8 +5,8 @@
     * **EnumSet**
     * **CopyOnWriteArraySet** (concurrent)
     * **HashSet**
+      * **LinkedHashSet**
     * **TreeSet**
-    * **LinkedHashSet**
   * _SortedSet_
     * _NavigableSet_
       * **ConcurrentSkipListSet** (concurrent)
