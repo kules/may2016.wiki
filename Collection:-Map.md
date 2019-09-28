@@ -7,7 +7,7 @@
     * **WeakHashMap**
   * _SortedMap_
     * _NavigableMap_
-      * **TeeMap**
+      * **TreeMap**
       * _ConcurrentNavigableMap_
         * **ConcurrentSkipListMap**  
   *  _ConcurrentMap_
