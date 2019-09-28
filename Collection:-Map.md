@@ -34,7 +34,8 @@
 | | | |
 |--|--|--|
 | Mutation | `pollFirstEntry`<br>`pollLastEntry` | | 
-| Read | `ceilingKey`<br>`floorKey`<br>`higherKey`<br>`lowerKey`<br>`ceilingEntry`<br>`floorEntry`
+| Read | `ceilingKey`<br>`floorKey`<br>`higherKey`<br>`lowerKey`<br>`ceilingEntry`<br>`floorEntry` |
+| View | `descendingMap`<br>`descendingKeySet`<br>`navigableKeySet`<br>`headMap` |
 
 ### Links
 * [Java 8: Declarative ways of modifying a Map using compute, merge and replace](https://www.deadcoderising.com/2017-02-14-java-8-declarative-ways-of-modifying-a-map-using-compute-merge-and-replace/)
