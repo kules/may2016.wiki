@@ -10,6 +10,7 @@
     * _@EmbeddedId_ - the id field
     * _@Embeddable_ - the embeddable class
 
+
 ### Caching
 * [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled. When we query an entity first time, it is retrieved from the database and stored in the first level cache associated with the hibernate session. If we query the same object again with the same session object, it will be loaded from cache and no sql query will be executed.
 
@@ -25,7 +26,7 @@
 
 Both the org.hibernate.Session API and javax.persistence.EntityManager API represent a context for dealing with persistent data. This concept is called a persistence context. Persistent data has a state in relation to both a persistence context and the underlying database.
 * Entity states
-  * new, or transient - the entity has just been instantiated and is not associated with a persistence context. It has no persistent representation in the database and no identifier value has been assigned.
-  * managed, or persistent - the entity has an associated identifier and is associated with a persistence context.
-  * detached - the entity has an associated identifier but is no longer associated with a persistence context (usually because the persistence context was closed or the instance was evicted from the context)
-  * removed - the entity has an associated identifier and is associated with a persistence context, however it is scheduled for removal from the database.
+  * _new_, or _transient_ - the entity has just been instantiated and is not associated with a persistence context. It has no persistent representation in the database and no identifier value has been assigned.
+  * _managed_, or _persistent_ - the entity has an associated identifier and is associated with a persistence context.
+  * _detached_ - the entity has an associated identifier but is no longer associated with a persistence context (usually because the persistence context was closed or the instance was evicted from the context)
+  * _removed_ - the entity has an associated identifier and is associated with a persistence context, however it is scheduled for removal from the database.
