@@ -11,7 +11,8 @@
     * _@Embeddable_ - the embeddable class
 
 ### Caching
-* [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled. When we query an entity first time, it is retrieved from the database and stored in the first level cache associated with hibernate session. If we query the same object again with the same session object, it will be loaded from cache and no sql query will be executed.
+* [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled. When we query an entity first time, it is retrieved from the database and stored in the first level cache associated with the hibernate session. If we query the same object again with the same session object, it will be loaded from cache and no sql query will be executed.
 
 ![](https://howtodoinjava.com/wp-content/uploads/hibernate_first_level_cache.jpg)
 * [Second Level Cache](https://www.baeldung.com/hibernate-second-level-cache) -  second-level cache is SessionFactory-scoped, meaning it is shared by all sessions created with the same session factory. 
+   In order to make an entity eligible for second-level caching, we annotate it with Hibernate specific @org.hibernate.annotations.Cache annotation and specify a cache concurrency strategy.
