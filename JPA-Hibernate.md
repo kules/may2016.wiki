@@ -11,4 +11,4 @@
 *** _@Embeddable_ - the embeddable class
 
 ### Caching
-# [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled.
+* [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled.
