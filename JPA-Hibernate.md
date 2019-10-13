@@ -15,4 +15,17 @@
 
 ![](https://howtodoinjava.com/wp-content/uploads/hibernate_first_level_cache.jpg)
 * [Second Level Cache](https://www.baeldung.com/hibernate-second-level-cache) -  second-level cache is SessionFactory-scoped, meaning it is shared by all sessions created with the same session factory. 
-   In order to make an entity eligible for second-level caching, we annotate it with Hibernate specific @org.hibernate.annotations.Cache annotation and specify a cache concurrency strategy.
+
+  In order to make an entity eligible for second-level caching, we annotate it with Hibernate specific @org.hibernate.annotations.Cache annotation and specify a cache concurrency strategy.
+  * READ_ONLY
+  * READ_WRITE
+  * TRANSACTIONAL
+  * 
+### Persistence Context
+
+Both the org.hibernate.Session API and javax.persistence.EntityManager API represent a context for dealing with persistent data. This concept is called a persistence context. Persistent data has a state in relation to both a persistence context and the underlying database.
+* Entity states
+  * new, or transient - the entity has just been instantiated and is not associated with a persistence context. It has no persistent representation in the database and no identifier value has been assigned.
+  * managed, or persistent - the entity has an associated identifier and is associated with a persistence context.
+  * detached - the entity has an associated identifier but is no longer associated with a persistence context (usually because the persistence context was closed or the instance was evicted from the context)
+  * removed - the entity has an associated identifier and is associated with a persistence context, however it is scheduled for removal from the database.
