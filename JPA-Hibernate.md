@@ -10,6 +10,11 @@
     * _@EmbeddedId_ - the id field
     * _@Embeddable_ - the embeddable class
 
+### Default Fetch Type
+OneToMany: LAZY
+ManyToOne: EAGER
+ManyToMany: LAZY
+OneToOne: EAGER
 
 ### Caching
 * [First level cache](https://howtodoinjava.com/hibernate/understanding-hibernate-first-level-cache-with-example/) - enabled by default and can't be disabled. When we query an entity first time, it is retrieved from the database and stored in the first level cache associated with the hibernate session. If we query the same object again with the same session object, it will be loaded from cache and no sql query will be executed.
