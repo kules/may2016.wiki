@@ -7,6 +7,6 @@
 * _Queue_
   * _BlockingQueue_
 * _ConcurrentMap_
-  **ConcurrentHashMap**
+  * **ConcurrentHashMap**
 * **CopyOnWriteArrayList**
 * **CopyOnWriteArraySet**
